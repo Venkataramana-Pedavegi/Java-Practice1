@@ -1,4 +1,4 @@
-public class forr {
+public class form {
     public static void main(String args[]){
     for(int i=1;i<=5;i++){
         System.out.println("day " + i);

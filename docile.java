@@ -1,4 +1,4 @@
-public class dowhile {
+public class docile {
     public static void main(String[] args){
         int i=10;
         do{

@@ -1,6 +1,6 @@
 public class switch1 {
     public static void main(String[] args){
-        int n = 9;
+        int n = 5;
         switch (n) {
             case 1:
                 System.err.println("Monday");

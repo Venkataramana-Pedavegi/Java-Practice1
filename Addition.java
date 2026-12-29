@@ -1,6 +1,6 @@
 import java.util.Scanner;
 
-public class Addition {
+public class Addition { 
     int res;
     void read(){
         int n1;
@@ -85,6 +85,7 @@ class modulo{
 }
 class calculator{
     public static void main(String[] args) {
+        
         Addition a1=new Addition();
         a1.read();
         a1.display();

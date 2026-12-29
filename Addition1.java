@@ -7,7 +7,7 @@ public class Addition1 {
     void display(){
         System.out.println("Addition:"+res);
     }
-    
+         
 }
 class subtraction{
     int res;

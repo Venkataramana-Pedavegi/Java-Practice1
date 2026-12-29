@@ -1,9 +1,9 @@
 import java.util.*;
  class student{
     String SName,Sid;
-    static String collegeName="SVEC";
+    static String collegeName="SVEC";   
 
-    void read(String SName, String Sid){
+    void read(String SName, String Sid){   
         this.SName=SName;
         this.Sid=Sid;
     }

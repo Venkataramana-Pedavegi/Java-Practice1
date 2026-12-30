@@ -24,7 +24,6 @@ class Union extends Bank{
 }
 class Demo1{
     public static void main(String[] args) {
-        //Bank b1=new Bank();
         Sbi s1=new Sbi();
         Hdfc h1=new Hdfc();
         Union u1=new Union();

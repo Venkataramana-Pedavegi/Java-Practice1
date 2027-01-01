@@ -1,5 +1,5 @@
 public class Srandom {
-    static String name="svec";
+    static String name;
     void read(String name){
         this.name=name;
     }
@@ -17,7 +17,7 @@ public class Srandom {
         Srandom s8=new Srandom();
         Srandom s9=new Srandom();
         Srandom s10=new Srandom();
-        s1.name="giet";
+        //s1.name="giet";
         //System.out.println("clg:"+name);
 
 

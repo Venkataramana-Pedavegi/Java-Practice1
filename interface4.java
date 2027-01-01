@@ -6,7 +6,6 @@ abstract class onlinePayment implements PaymentGateWay{
         System.out.println("connectToServer");
     }
     abstract void payment(double amt);
-    
 }
 class CreditCard extends onlinePayment{
     void payment(double amt){

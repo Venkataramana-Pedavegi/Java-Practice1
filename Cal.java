@@ -9,7 +9,6 @@ abstract class MyCalculator implements Calculator{
     public void subtract(double n1, double n2){
         System.out.println("addition:"+(n1-n2));
     }
-
 }
 class Addition extends MyCalculator{
     void addition(double n1, double n2){

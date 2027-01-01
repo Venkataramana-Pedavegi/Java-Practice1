@@ -28,7 +28,7 @@ void display(){
  }
  class EmployeeDemo {
     public static void main(String[] args) {
-        Employee p1=new programmer();
+        programmer p1=new programmer();
 
         p1.read();
         p1.display();

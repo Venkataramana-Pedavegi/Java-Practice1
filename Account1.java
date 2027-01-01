@@ -12,6 +12,7 @@ public class Account1 {
         amount=sc.nextFloat();
         fixedBalance=fixedBalance + amount;
         System.out.println("deposited amount:"+fixedBalance );
+        sc.close();
     }
     void withdrawal(){
         float amount;
@@ -27,7 +28,7 @@ public class Account1 {
         else{
             System.out.println("insufficient balance");
         }
-       
+       sc.close();
     }
     void bankBalance(){
         System.out.println("remaining balance:"+fixedBalance);

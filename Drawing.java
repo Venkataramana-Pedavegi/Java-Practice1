@@ -64,7 +64,7 @@ public class Drawing {
         System.out.println("Rectangle:");
         s1.draw();
 
-        System.out.println("\nCircle:");
+        System.out.println("Circle:");
         c1.draw();
     }
 }

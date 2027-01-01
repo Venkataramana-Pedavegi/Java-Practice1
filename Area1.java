@@ -13,11 +13,15 @@ class Rectangle extends Area{
 }
 class Circle extends Area{
     void area(float r){
+
         System.out.println("Arae is:"+(r*3.14*r));
     }
 }
 class Square extends Area{
     void area(double d){
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter d value");
+        d=sc.nextDouble();
         System.out.println("area is:"+(d*d));
     }
 

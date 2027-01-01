@@ -16,10 +16,6 @@ class details extends Student{
     details(String name,String id ){
         super(name, id);
     }
-    //public void displayDetails(){
-     //   System.out.println("Student name:"+name);
-       // System.out.println("Student id:"+id);
-    //}
 }
 public class Interface8 {
     public static void main(String[] args) {

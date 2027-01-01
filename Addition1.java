@@ -9,7 +9,7 @@ public class Addition1 {
     }
          
 }
-class subtraction{
+class subtraction1{
     int res;
     void perform(int n1,int n2){
         res=n1-n2;
@@ -75,7 +75,7 @@ class cal{
                     }
                     break;
                 case 2:
-                    subtraction s1=new subtraction();
+                    subtraction1 s1=new subtraction1();
                     for(int i=0;i<n;i++){
                     s1.perform(n1, n2);
                      s1.display();
@@ -107,9 +107,9 @@ class cal{
                     System.out.println("please enter valid operation");
                     break;
             }
-            
+            sc.close();
          }
-
+         //sc.close();
 
     }
 
